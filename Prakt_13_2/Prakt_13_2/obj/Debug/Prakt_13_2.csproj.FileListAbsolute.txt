@@ -1,0 +1,11 @@
+G:\программирование\Prakt_13_2\Prakt_13_2\bin\Debug\Prakt_13_2.exe.config
+G:\программирование\Prakt_13_2\Prakt_13_2\bin\Debug\Prakt_13_2.exe
+G:\программирование\Prakt_13_2\Prakt_13_2\bin\Debug\Prakt_13_2.pdb
+G:\программирование\Prakt_13_2\Prakt_13_2\obj\Debug\Prakt_13_2.csproj.AssemblyReference.cache
+G:\программирование\Prakt_13_2\Prakt_13_2\obj\Debug\pract13_2.Form1.resources
+G:\программирование\Prakt_13_2\Prakt_13_2\obj\Debug\Prakt_13_2.Properties.Resources.resources
+G:\программирование\Prakt_13_2\Prakt_13_2\obj\Debug\Prakt_13_2.csproj.GenerateResource.cache
+G:\программирование\Prakt_13_2\Prakt_13_2\obj\Debug\Prakt_13_2.csproj.CoreCompileInputs.cache
+G:\программирование\Prakt_13_2\Prakt_13_2\obj\Debug\Prakt_13_2.exe
+G:\программирование\Prakt_13_2\Prakt_13_2\obj\Debug\Prakt_13_2.pdb
+G:\программирование\Prakt_13_2\Prakt_13_2\obj\Debug\Prakt_13_2.exe.config
